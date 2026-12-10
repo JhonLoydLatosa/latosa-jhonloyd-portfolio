@@ -1,0 +1,151 @@
+{
+  "personalInfo": {
+    "name": "Jhon Loyd Latosa",
+    "siteName": "llourd.dev",
+    "role": "IT Student | Aspiring Frontend Developer",
+    "tagline": "Growing, creating, and discovering new possibilities.",
+    "introduction": "I'm a third-year Information Technology student at Caraga State University – Main Campus. I enjoy learning about technology, exploring creative ideas, and developing my skills one step at a time.",
+    "profileImage": "images/profile.jpg",
+    "location": "Butuan City, Philippines",
+    "about": "This portfolio presents my learning journey, technical interests, and selected academic prototypes. I am working toward becoming a capable developer by practicing web technologies, understanding software systems, and building useful digital experiences.",
+    "goals": [
+      "Strengthen my foundations in frontend and backend development",
+      "Build accessible, responsive, and user-focused websites",
+      "Continue learning databases, software engineering, and emerging technologies"
+    ],
+    "email": "REPLACE_WITH_YOUR_EMAIL"
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JhonLoydLatosa",
+      "handle": "JhonLoydLatosa"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/lvbl2llourd",
+      "handle": "lvbl2llourd"
+    }
+  ],
+  "skillCategories": [
+    {
+      "name": "Frontend Development",
+      "items": [
+        {
+          "name": "HTML5",
+          "level": "Fundamentals"
+        },
+        {
+          "name": "CSS3",
+          "level": "Fundamentals"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Currently learning"
+        }
+      ]
+    },
+    {
+      "name": "Frameworks & Styling",
+      "items": [
+        {
+          "name": "Vue.js",
+          "level": "Currently learning"
+        },
+        {
+          "name": "Nuxt.js",
+          "level": "Currently learning"
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": "Currently learning"
+        }
+      ]
+    },
+    {
+      "name": "Database & Tools",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "level": "Academic practice"
+        },
+        {
+          "name": "Prisma ORM",
+          "level": "Currently learning"
+        },
+        {
+          "name": "Git & GitHub",
+          "level": "Practicing"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Sakay Transpo",
+      "category": "Web and Application Development",
+      "description": "A transportation-focused web interface concept developed as a frontend project. User explores clear navigation and a user-friendly layout for transport-related information.",
+      "image": "images/project1.png",
+      "technologies": [
+        "Nuxt.js",
+        "Vue.js",
+        "Tailwind CSS"
+      ],
+      "link": "https://github.com/JhonLoydLatosa/Sakay-Project",
+      "linkLabel": "View GitHub repository ↗",
+      "status": "Full web and application"
+    },
+    {
+      "title": "Digital Profile (Basic)",
+      "category": "Web Development",
+      "description": "A basic digital profile and personal portfolio built with Vue.js and Nuxt.js, styled with Tailwind CSS to present profile information and selected work.",
+      "image": "images/digital-profile.png",
+      "technologies": [
+        "Vue.js",
+        "Nuxt.js",
+        "Tailwind CSS"
+      ],
+      "link": "https://github.com/JhonLoydLatosa/Digital-Profile",
+      "linkLabel": "View GitHub repository ↗",
+      "status": "Basic portfolio"
+    },
+    {
+      "title": "Books Open Library",
+      "category": "Web Development",
+      "description": "A personal library app for discovering books, organizing a collection, tracking reading progress, and exploring stories in one place.",
+      "image": "images/books-open-library.png",
+      "technologies": [
+        "Web Development",
+        "Book Discovery",
+        "Reading Tracker"
+      ],
+      "link": "https://github.com/JhonLoydLatosa/Books-Open-Library",
+      "linkLabel": "View GitHub repository ↗",
+      "status": "Personal library app"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University – Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2024 – Present",
+      "description": "Currently pursuing a degree in Information Technology and developing knowledge in programming, software development, web technologies, and computer systems."
+    }
+  ],
+  "interests": [
+    "Frontend Development",
+    "UI/UX Design",
+    "Web Technologies",
+    "Creative Design"
+  ],
+  "hobbies": [
+    "Playing online games",
+    "Listening to music",
+    "Watching movies",
+    "Exploring new technologies"
+  ],
+  "footer": {
+    "copyright": "© 2026 Jhon Loyd Latosa. All rights reserved.",
+    "note": "Made with creativity and curiosity."
+  }
+}

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101827" />
+    <meta
+      name="description"
+      content="Personal portfolio of Jhon Loyd Latosa, an Information Technology student and aspiring frontend developer."
+    />
+    <title>Jhon Loyd Latosa | Portfolio</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Go to homepage"
+          ><span class="brand-mark">JL</span><span data-site-name></span
+        ></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Switch color theme"
+        >
+          ◐
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <p class="loading-state" id="loading-state" role="status">
+        Loading portfolio content…
+      </p>
+      <div class="error-state" id="error-state" role="alert" hidden>
+        <h2>Portfolio content could not be loaded</h2>
+        <p>
+          Please run this website through a local web server and check that
+          <code>data/portfolio.json</code> exists.
+        </p>
+        <button class="button button-primary" id="retry-load" type="button">
+          Try again
+        </button>
+      </div>
+      <div id="portfolio-content" hidden>
+        <section class="hero section" id="home" aria-labelledby="hero-title">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span class="status-dot"></span> Personal portfolio
+              </p>
+              <p class="eyebrow">HELLO, I'M</p>
+              <h1 id="hero-title">
+                <span data-name-first></span
+                ><span class="accent" data-name-last></span>
+              </h1>
+              <h2 data-role></h2>
+              <p class="lead" data-tagline></p>
+              <p class="body-copy" data-introduction></p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#projects"
+                  >Explore my work <span aria-hidden="true">↗</span></a
+                ><a class="button button-outline" href="#contact"
+                  >Let's connect</a
+                >
+              </div>
+              <div
+                class="tech-strip"
+                id="hero-technologies"
+                aria-label="Technologies"
+              ></div>
+            </div>
+            <div class="hero-visual">
+              <div class="photo-frame">
+                <img data-profile-image alt="Portrait of the portfolio owner" />
+                <div class="photo-caption">
+                  <span class="status-dot"></span
+                  ><span
+                    >Currently learning<br /><strong
+                      >Information Technology</strong
+                    ></span
+                  >
+                </div>
+              </div>
+              <p class="visual-caption">A little introduction about me</p>
+            </div>
+          </div>
+        </section>
+        <section
+          class="section section-muted"
+          id="about"
+          aria-labelledby="about-title"
+        >
+          <div class="container two-column">
+            <div>
+              <p class="eyebrow">01 / ABOUT ME</p>
+              <h2 class="section-title" id="about-title">
+                More than just <span class="accent">a student.</span>
+              </h2>
+            </div>
+            <div>
+              <p class="body-copy" data-about></p>
+              <h3 class="subheading">What I'm working toward</h3>
+              <ul class="goal-list" id="goal-list"></ul>
+              <p class="location-line" data-location></p>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <div class="container">
+            <p class="eyebrow">02 / CAPABILITIES</p>
+            <h2 class="section-title" id="skills-title">
+              Skills & technologies
+            </h2>
+            <p class="section-intro">
+              Tools and concepts I am learning and practicing as I grow as a
+              developer.
+            </p>
+            <div class="skill-grid" id="skills-list"></div>
+          </div>
+        </section>
+        <section
+          class="section section-muted"
+          id="projects"
+          aria-labelledby="projects-title"
+        >
+          <div class="container">
+            <div class="section-heading-row">
+              <div>
+                <p class="eyebrow">03 / SELECTED WORK</p>
+                <h2 class="section-title" id="projects-title">Projects</h2>
+                <p class="section-intro">
+                  Academic work that reflect my ongoing learning.
+                </p>
+              </div>
+              <div class="project-tools">
+                <label class="visually-hidden" for="project-search"
+                  >Search projects</label
+                ><input
+                  id="project-search"
+                  type="search"
+                  placeholder="Search projects…"
+                /><label class="visually-hidden" for="project-filter"
+                  >Filter projects</label
+                ><select id="project-filter">
+                  <option value="all">All categories</option>
+                </select>
+              </div>
+            </div>
+            <div
+              class="project-grid"
+              id="projects-list"
+              aria-live="polite"
+            ></div>
+            <p class="empty-state" id="project-empty" hidden>
+              No projects match your search.
+            </p>
+          </div>
+        </section>
+        <section
+          class="section"
+          id="education"
+          aria-labelledby="education-title"
+        >
+          <div class="container">
+            <p class="eyebrow">04 / EDUCATION</p>
+            <h2 class="section-title" id="education-title">
+              My learning journey
+            </h2>
+            <div class="education-list" id="education-list"></div>
+          </div>
+        </section>
+        <section
+          class="section section-muted"
+          id="contact"
+          aria-labelledby="contact-title"
+        >
+          <div class="container contact-panel">
+            <div>
+              <p class="eyebrow">05 / GET IN TOUCH</p>
+              <h2 class="section-title" id="contact-title">Let's connect.</h2>
+              <p class="body-copy">
+                Have a question, collaboration idea, or opportunity? Feel free
+                to reach out.
+              </p>
+            </div>
+            <div class="contact-details">
+              <a class="contact-email" id="contact-email"></a>
+              <div class="social-links" id="social-links"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-copyright></p>
+        <p data-footer-note></p>
+      </div>
+    </footer>
+    <button
+      class="back-to-top"
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+    >
+      ↑
+    </button>
+  </body>
+</html>
